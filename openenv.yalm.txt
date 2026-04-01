@@ -1,0 +1,6 @@
+name: simple-openenv
+
+entrypoint: server.py
+
+tasks:
+  - name: test
